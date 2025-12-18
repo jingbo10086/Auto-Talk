@@ -1,0 +1,7 @@
+{
+  "name": "Auto-Talk: 智能语言私教",
+  "description": "实时 AI 语言教练，模拟真实场景对话，提供即时语法纠错与高保真语音反馈。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
